@@ -79,7 +79,7 @@ Both processed datasets contain 55 features.
 - Google Colab
 - Jupyter Notebook
 
-##Project Files
+## Project Files
 - `Week2_Prepare_Data.ipynb` – Notebook containing the preprocessing code and execution results.
 - `Week2_Prepare_Data_Report_Final.docx` – Detailed report describing the task and its results.
 
